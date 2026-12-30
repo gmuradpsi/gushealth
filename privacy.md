@@ -29,7 +29,7 @@ If you enable iCloud backup in Settings:
 
 ## AI Assist (optional Google Gemini or Anthropic Claude integration)
 
-GusHealth's optional "AI Assist" feature lets you describe a meal or workout in plain English and get an estimated calorie/protein/intensity/duration breakdown. Starting in v0.6.0, you choose which AI provider powers it: **Google Gemini** (free for personal use; the default) or **Anthropic Claude** (paid; does not train on your inputs). The choice is made in Settings → AI Assistant → Provider.
+GusHealth's optional "AI Assist" feature lets you describe a meal or workout in plain English and get an estimated calorie/protein/intensity/duration breakdown. Starting in v0.6.0, you choose which AI provider powers it: **Google Gemini** (free for personal use) or **Anthropic Claude** (paid; does not train on your inputs). The choice is made in Settings → AI Assistant → Provider.
 
 When you use AI Assist:
 
