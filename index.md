@@ -17,4 +17,4 @@ A focused personal tracker for calories, protein, exercise, and weight on iPhone
 
 ## App Store
 
-GusHealth is on the [App Store](#) (link goes live when the app is approved).
+GusHealth is on the [App Store](https://apps.apple.com/app/id6768128866).
