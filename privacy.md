@@ -1,6 +1,6 @@
 # GusHealth Privacy Policy
 
-**Last updated:** June 18, 2026 (v0.6.0)
+**Last updated:** December 30, 2026
 
 GusHealth is a personal health tracker that stores data locally on your device and optionally syncs it to your own private iCloud database. This policy describes what data the app handles and where it goes.
 
@@ -51,6 +51,7 @@ Your API keys (Google Gemini and/or Anthropic, if you've set them up) are stored
 - `kSecAttrAccessibleWhenUnlockedThisDeviceOnly` — keys are readable only when the device is unlocked.
 - "This device only" — keys are NOT backed up to iCloud Keychain, are NOT included in encrypted device backups, and do NOT sync to your other devices.
 - The two providers' keys are stored in separate Keychain entries, so removing one does not affect the other.
+- iOS can keep Keychain entries after an app is deleted, so remove your keys before you delete GusHealth. See "Delete the entire app" under [Your rights and controls](#your-rights-and-controls).
 
 ## Widget data sharing
 
@@ -79,7 +80,13 @@ The developer of GusHealth has no servers, no analytics dashboard, and no way to
 - **Disable iCloud backup**: Settings → iCloud backup toggle.
 - **Switch AI provider**: Settings → AI Assistant → Provider.
 - **Remove an API key** (per provider): Settings → AI Assistant → tap the provider row → Remove stored key.
-- **Delete the entire app**: standard iOS app deletion. Removes all local data and Keychain entries. If iCloud backup is enabled, the iCloud copy is preserved (use "Erase logs + iCloud copy" first if you want it gone too).
+- **Delete the entire app**: standard iOS app deletion. This removes the app's local data, but iOS can keep your AI API keys in the Keychain. If you have saved a key, do one of these **before you delete the app**:
+  - Use "Remove an API key" above for each provider you set up. This keeps your logs and any iCloud copy.
+  - Use "Erase EVERYTHING" above. If iCloud backup is on, this also erases the iCloud copy.
+
+  If you have already deleted the app, you can reinstall it and remove the key, or revoke the key in Google AI Studio or the Anthropic Console.
+
+  If iCloud backup is enabled, deleting the app alone preserves the iCloud copy. Use "Erase logs + iCloud copy" first if you want it gone too.
 
 ## Children's privacy
 
