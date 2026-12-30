@@ -26,7 +26,7 @@ A: No, not for normal use. Everything works offline. The optional "AI Assist" fe
 A: First choose your provider in Settings → AI Assistant → Provider. Google Gemini is the default. You then add your own API key for that provider:
 
 - **Google Gemini** (free for personal use): Tap Add Meal → AI Assisted, OR Settings → AI Assistant → Google Gemini API key. The in-app walkthrough has 7 steps and takes about 30 seconds. You'll need a free Google account.
-- **Anthropic Claude** (paid): Tap Add Meal → AI Assisted, OR Settings → AI Assistant and tap the Anthropic key row. The in-app walkthrough shows you how to get a key from the Anthropic Console. You'll need an Anthropic account with a payment method.
+- **Anthropic Claude** (paid): Tap Add Meal → AI Assisted, OR Settings → AI Assistant → Anthropic API key. The in-app walkthrough has 6 steps and shows you how to get a key from the Anthropic Console. You'll need an Anthropic account with a payment method.
 
 **Q: Where is my data stored?**
 A: On your device. Optionally, you can enable iCloud backup in Settings, which syncs your data to your own private iCloud database. The developer of GusHealth has no access to your data either way.
